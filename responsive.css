@@ -1,0 +1,164 @@
+@media only screen and (max-width: 1199px){
+.plans-section .plans-list-content-wrap {
+	grid-template-columns: 231px 2fr 1fr 1fr;
+}
+.plans-section .plans-list-content-wrap .plans-list-content {
+  margin-right: 19px;
+}
+.plans-section .plans-list-content-wrap .plans-list-button {
+  margin-left: 0;
+}
+.plans-section .plans-list-content-wrap::before {
+	transform: translateX(-35%);
+	width: 25px;
+	height: 25px;
+	font-size: 0.775rem;
+}
+.plans-section .plans-list-content-wrap .plans-list-logos img {
+  height: 95px;
+  width: 170px;
+}
+.plans-section .plans-list-content-wrap .plans-list-button span {
+  padding-right: 19px;
+}
+}
+@media only screen and (max-width: 1023px) {
+  .plans-section .plans-list-content-wrap .plans-list-logos img {
+    height: 55px;
+    width: 110px;
+  }
+  .plans-section .plans-list-content-wrap {
+    grid-template-columns: repeat(2,1fr);
+    grid-row-gap: 40px;
+    padding-right: 0;
+    align-items: flex-start;
+  }
+  .plans-section .plans-list-content-wrap .plans-list-logos img {
+  height: 115px;
+  width: 200px;
+}
+.plans-list-content-wrap .plan-coupon {
+  margin: 8px 0 16px;
+}
+.plans-section .plans-list-content-wrap .plans-list-button {
+    text-align: center;
+  }
+  .plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating-wrap {
+  justify-content: center;
+}
+.plans-section .plans-list-content-wrap .plans-list-rating-hover-wrap, 
+.plans-section .plans-list-content-wrap .plans-list-button {
+  border-top: 2px solid #000;
+  padding-top: 20px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container {
+	left: 100px;
+	top: 82px;
+}
+}
+@media only screen and (max-width: 767px){
+.plans-section .plans-list-content-wrap::before {
+	transform: unset;
+	width: 25px;
+	height: 27px;
+	left: 0;
+	border-radius: 0;
+	border-bottom-right-radius: 7px;
+	background-color: rgb(196, 196, 196);
+	color: #fff;
+	border: 0;
+	top: 0;
+}
+.plans-section .plans-list-content-wrap .plans-list-tag span {
+  color: inherit;
+  font-size: 13px;
+  line-height: 24px;
+}
+.plans-section .plans-list-content-wrap .plans-list-tag {
+	font-size: .9rem;
+	padding: 1.4px 7.7px;
+	line-height: 0em;
+	margin-left: 5px;
+}
+.plans-section .plans-list-content-wrap .plans-list-logos img {
+    height: 75px;
+    width: 120px;
+  }
+  .plans-section .plans-list-content-wrap .plans-list-logos {
+  grid-column: 1/3;
+}
+ .plans-section .plans-list-content-wrap {
+    padding: 20px 10px;
+    grid-row-gap: 20px;
+  }
+  .plans-section .plans-list-content-wrap .plans-list-content {
+    margin-right: 0;
+    grid-column: 1/3;
+  }
+  .plans-list-content-wrap .plans-list-content .plans-content-heading {
+  font-size: 0.9rem;
+}
+.plans-list-content-wrap .plans-list-content .plans-list-inner-list li span {
+  font-size: 13px;
+}
+.plans-list-rating-hover-wrap .plans-list-rating-right-wrap .plans-list-stars svg {
+  height: 12px;
+  width: 12px;
+  font-size: 0;
+}
+.plans-list-rating-right-wrap .plans-list-rating-onescore span {
+  font-size: 11px;
+  position: relative;
+  top: -4px;
+}
+.plans-list-rating-right-wrap .plans-list-rating-onescore svg {
+  height: 12px;
+  width: 12px;
+  font-size: 1.2rem;
+  margin-left: 3px;
+  position: relative;
+  top: -2px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating span {
+  font-size: 29px;
+}
+  .plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating-wrap {
+    justify-content: flex-start;
+  }
+  .common-btn {
+	font-size: 14px;
+	line-height: 18px;
+	border-radius: 3px;
+	padding: 10px 25px;
+}
+.common-btn svg {
+	font-size: 11px;
+}
+ .plans-section .plans-list-content-wrap .plans-list-button {
+    text-align: end;
+  }
+  .plans-section .plans-list-content-wrap .plans-list-button span {
+	padding: 0;
+	text-align: end;
+	font-size: 11px;
+	padding-right: 33px;
+}
+ .plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container {
+    left: 0;
+    top: 72px;
+  }
+  .plans-list-content-wrap .plans-list-hover-container .plan-list-hover-text-wrap strong {
+  font-size: 14px;
+}
+.plans-list-content-wrap .plans-list-hover-container .plan-list-hover-text-wrap small {
+  font-size: 11px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .score {
+	width: 40px;
+	height: 40px;
+	margin-right: 0;
+}
+.plans-section .most-popular-plan .plans-list-content-wrap .plans-list-tag {
+  margin-left: 0;
+}
+}

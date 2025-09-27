@@ -1,0 +1,658 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica Neue,Arial,Noto Sans,sans-serif;
+    color: #2d2d2d;
+}
+html,body{
+    overflow-x: hidden;
+}
+.container{
+    max-width: 1090px;
+    padding: 0 15px;
+    width: 100%;
+    margin: 0 auto;
+}
+.common-img{
+    height: auto;
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
+}
+.common-img-parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: #009ddf;
+}
+ul {
+  list-style: none;
+}
+.head-top h6 {
+  font-size: 13px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 140%;
+}
+.head-top h6 a{
+    text-decoration: underline;
+    font-weight: 600;
+}
+.head-top {
+  margin-right: 20px;
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+}
+.head-bottom .head-bottom-wrap {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  align-items: center;
+}
+.head-bottom .common-img-parent {
+  height: 45px;
+  pointer-events: none;
+  justify-content: flex-start;
+}
+.head-bottom .common-img-parent .common-img {
+  pointer-events: all;
+}
+.head-bottom-wrap .head-menu ul {
+  display: flex;
+  justify-content: flex-end
+}
+.head-bottom-wrap .head-menu ul li:not(:last-of-type) {
+  margin-right: 20px;
+}
+.head-bottom {
+  padding: 7px 0;
+}
+.head-bottom .head-bottom-wrap .head-menu {
+  margin-top: 5px;
+  margin-right: 10px;
+}
+.banner{
+    background: url("images/New-desktop-header-image-1.avif") no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 220px;
+    padding-top: 26px;
+    background-position: right;
+}
+.banner h2 {
+  font-weight: 600;
+  font-size: 2.35rem;
+  letter-spacing: .8px;
+}
+.banner .banner-wrap {
+  max-width: 890px;
+}
+.banner p {
+    font-size: 1.125rem;
+    line-height: 1.6rem;
+  margin-top: 15.5px;
+  margin-bottom: 26.9px;
+}
+.banner-wrap .banner-last-update {
+  font-size: 16px;
+  line-height: 1.7em;
+  margin-bottom: 27px;
+}
+.banner .container {
+  position: relative;
+}
+.banner .container .banner-disclourse {
+  position: absolute;
+  left: auto;
+  right: 0;
+  top: auto;
+  bottom: 0;
+  line-height: 1.7em;
+  font-size: 16px;
+}
+.banner .container .banner-disclourse {
+  position: absolute;
+  left: auto;
+  right: -113px;
+  top: auto;
+  bottom: -13px;
+}
+.banner-wrap .banner-last-update svg {
+  margin-right: 5px;
+  position: relative;
+  top: 1px;
+}
+.plans-section .plan-benificts ul li img, 
+.plans-section .plan-benificts ul li svg {
+width: 25px;
+  height: 25px;
+  margin-right: 5px;
+}
+.plans-section .plan-benificts ul li svg {
+width: 20px;
+  height: 20px;
+}
+.plans-section .plan-benificts ul {
+  display: flex;
+  margin: 7px 0;
+  padding-left: 4px;
+}
+.plans-section .plan-benificts ul li {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  line-height: 1em;
+}
+.plans-section .plan-benificts ul li:not(:last-of-type) {
+  margin-right: 35px;
+}
+.plans-section .plan-benificts ul li svg * {
+  color: rgb(3, 116, 239);
+}
+.plans-section .plans-list-content-wrap {
+  display: grid;
+  grid-template-columns: 251px 2fr 1fr 1fr;
+  box-shadow: 0 0 7px rgba(0,0,0,.25);
+  position: relative;
+  background: #fff;
+  padding-top: 25px;
+  margin-bottom: 10px;
+  padding-right: 18px;
+  align-items: center;
+  padding-bottom: 21px;
+}
+.plans-section .plans-list-content-wrap .plans-list-tag span {
+  color: inherit;
+}
+.plans-section .plans-list-content-wrap .plans-list-tag {
+  position: absolute;
+  background-color: rgb(179, 216, 32);
+  color: #fff;
+  font-weight: 400;
+  white-space: nowrap;
+  font-size: .9rem;
+  padding: 1.4px 7.7px;
+  border-bottom-right-radius: 7px;
+  top: 0;
+  left: 25px;
+  right: auto;
+  bottom: auto;
+  line-height: 1.7em;
+}
+.plans-section .plans-list > ul {
+  counter-reset: item;
+}
+.plans-section .plans-list > ul > li {
+  counter-increment: item;
+}
+.plans-section .plans-list-content-wrap::before {
+	content: counter(item);
+	position: absolute;
+	background: #fff;
+	left: 0;
+	color: #000;
+	border: 1px solid #000;
+	border-radius: 100%;
+	top: 35px;
+	transform: translateX(-55%);
+	width: 35px;
+	height: 35px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0;
+	font-size: 1.375rem;
+	font-weight: 400;
+}
+.plans-section .plans-list-content-wrap .plans-list-logos img {
+  height: 115px;
+  width: 200px;
+}
+.plans-list-content-wrap .plans-list-content .plans-content-heading {
+	font-size: 1rem;
+	font-weight: 600;
+	line-height: 1.5em;
+}
+.plans-list-content-wrap .plans-list-content .plans-content-heading:hover,
+.plans-list-content-wrap .plans-list-content li span:hover {
+  color: #009ddf;
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-text {
+	border: 2px dashed #333;
+	border-radius: 8px;
+	background-color: #f5f5f5;
+	color: #333;
+	font-weight: 600;
+	font-size: .8rem;
+	text-align: center;
+	cursor: pointer;
+	padding: 4.7px 20px;
+	line-height: 1.7em;
+    transition: all .3s ease;
+}
+.plans-list-content-wrap .plan-coupon{
+    position: relative;
+    margin: 2px 0 9px;
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-text:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 15px rgba(0,0,0,.15),0 4px 5px rgba(0,0,0,.1);
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-scioors{
+    position: absolute;
+    top: -14px;
+  right: -3px;  
+    font-size: 1.1rem;
+    color: #000;
+    transition: all .3s ease;
+    transform-origin: center;
+    transform: rotate(160deg);
+    z-index: 3;
+}
+.plans-list-content-wrap .plan-coupon:hover .plan-coupon-scioors{
+    transform: rotate(180deg) translateX(25px) scale(1.1);
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-scioors * {
+  color: rgb(3, 116, 239);
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-text:before{
+    content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-style: solid;
+  box-shadow: 1px 1px 5px rgba(0,0,0,.4);
+  width: 0;
+  height: 0;
+  border-width: 0;
+  border-color: rgba(0,0,0,0) #056fce rgba(0,0,0,0) #056fce;
+  border-radius: 0 3px 0 8px;
+  transition: border-width .2s ease-out;
+  z-index: 2;
+}
+.plans-list-content-wrap .plan-coupon .plan-coupon-text:hover:before{
+    border-width: 0 20px 20px 0;
+}
+.plans-list-content-wrap .plans-list-content .plans-list-inner-list li:not(:last-of-type) {
+  margin-bottom: 11px;
+}
+.plans-list-content-wrap .plans-list-content .plans-list-inner-list li span {
+  margin-left: 6px;
+}
+.plans-list-content-wrap .plans-list-content .plans-list-inner-list li {
+  display: flex;
+}
+.plans-list-content-wrap .plans-list-content .plans-list-inner-list li svg {
+  margin-top: 5px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating span {
+	font-size: 2.3rem;
+	font-weight: 700;
+	line-height: 1.7em;
+}
+.plans-list-rating-hover-wrap .plans-list-rating-right-wrap .plans-list-stars svg {
+  height: 1em;
+  width: 1em;
+  font-size: 1.1rem;
+}
+.plans-list-rating-hover-wrap .plans-list-rating-right-wrap .plans-list-stars svg * {
+  color: inherit;
+}
+.plans-list-rating-right-wrap .plans-list-rating-onescore span {
+	font-size: 1rem;
+	color: #8d8e93;
+	font-weight: 400;
+	line-height: 1.7em;
+}
+.plans-list-rating-right-wrap .plans-list-rating-onescore svg {
+	height: 15px;
+	width: 15px;
+	font-size: 1.2rem;
+    margin-left: 4px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating-wrap {
+  display: flex;
+  align-items: center;
+}
+.plans-list-rating-hover-wrap .plans-list-rating-wrap .plans-list-stars {
+  position: relative;
+  top: 7.1px;
+}
+.plans-list-rating-hover-wrap .plans-list-rating-wrap .plans-list-rating-right-wrap {
+  margin-left: 3px;
+}
+.common-btn {
+	background: #056fce;
+	color: #fff;
+	font-family: Lato;
+	font-weight: 600;
+	font-size: 1.12rem;
+	transition: transform .2s linear,background-color .2s linear;
+	letter-spacing: .02em;
+	line-height: 1rem;
+	border-radius: 3px;
+	padding: 15.5px 45px;
+    display: inline-block;
+    position: relative;
+}
+.plans-section .plans-list-content-wrap .plans-list-button span {
+  display: block;
+  text-align: center;
+}
+.plans-section .plans-list-content-wrap .plans-list-fire {
+  position: absolute;
+  top: 0;
+  left: auto;
+  right: 0;
+  bottom: auto;
+  background-color: rgb(179, 216, 32);
+  color: #fff;
+  font-size: 1.3rem;
+  height: 27px;
+  padding: 0 6px;
+  border-bottom-left-radius: 7px;
+  padding-top: 3px;
+}
+.plans-section .plans-list-content-wrap .plans-list-fire svg * {
+  color: #fff;
+}
+.common-btn:hover svg {
+  opacity: 1;
+}
+.common-btn svg {
+  right: 10px;
+  font-size: 1rem;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: auto;
+  margin: auto;
+  opacity: 0;
+  transition: all .2s ease-in-out;
+}
+.common-btn svg * {
+  color: #fff;
+}
+.plans-section .plans-list-content-wrap .plans-list-content {
+  margin-right: 30px;
+}
+.plans-section .plans-list-content-wrap .plans-list-button {
+	margin-left: 26px;
+}
+.plans-section .plans-list {
+  padding-top: 4px;
+}
+.plans-section .most-popular-plan .plans-list-content-wrap .plans-list-tag {
+	left: 0;
+	right: 0;
+	text-align: center;
+    border-radius: 0;
+}
+.plans-section .most-popular-plan .plans-list-content-wrap {
+  padding-top: 54px;
+}
+.plans-section .most-popular-plan .plans-list-content-wrap::before {
+  display: none;
+}
+.plans-section .most-popular-plan {
+  border-top: 1px solid #cbcbcb;
+  border-bottom: 1px solid #cbcbcb;
+  padding-bottom: 17px;
+  margin-top: 30px;
+}
+.plans-section .most-popular-plan > h3 {
+  font-size: 1.4rem;
+  line-height: 1.7em;
+  margin: 19px 0 5px;
+}
+.plans-section .most-popular-plan .plans-list-fire {
+  display: none;
+}
+.plans-section .plans-list-content-wrap .plans-list-button span {
+  color: #707070;
+  font-size: 0.9rem;
+  letter-spacing: .02em;
+  line-height: .5rem;
+  margin-top: 5px;
+}
+.Injections-section .Injections-main-wrapper{
+    padding: 0 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-top: 32px;
+}
+.Injections-section .Injections-content h4 {
+  line-height: 2.2rem;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.Injections-section .Injections-content > p {
+  font-weight: 400;
+  line-height: 1.7em;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.Injections-section .Injections-content .Injections-logo-btn-wrap {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(245, 245, 245);
+  margin-bottom: 21px;
+}
+.Injections-content .Injections-logo-btn-wrap p {
+  line-height: 1.2rem;
+  font-size: 1.125rem;
+  color: #000;
+  text-transform: capitalize;
+  font-weight: 700;
+  text-align: center;
+}
+.Injections-section .Injections-content .Injections-logo-wrap, 
+.Injections-section .Injections-content .Injections-logo-wrap * {
+  height: 95px;
+  width: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Injections-section .Injections-main-wrapper .Injections-left {
+  width: 67.2%;
+  padding-right: 20px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right {
+  width: 32.8%;
+}
+.Injections-section .Injections-content h6 {
+  line-height: 2.2rem;
+  font-size: 1.25rem;
+  margin-bottom: 19px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right {
+  width: 32.8%;
+  padding: 10px 40px;
+  box-shadow: 0 0 3px rgba(0,0,0,.1);
+  background-color: #f5f5f5;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button:hover {
+  text-decoration: underline;
+}
+.Injections-section .Injections-main-wrapper .Injections-right h6 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.7em;
+  margin-bottom: 28px;
+}
+.Injections-section .Injections-main-wrapper .Injection-right-subheadings {
+  display: block;
+  font-weight: 700;
+  line-height: 1.7em;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.Injections-section .Injections-main-wrapper .Injection-right-para {
+  display: block;
+  opacity: .7;
+  font-weight: 400;
+  font-size: .8125rem;
+  line-height: 1.5rem;
+  margin-bottom: 12px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-image {
+  background: #ededed;
+  height: 180px;
+  margin-bottom: 5px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button {
+  line-height: 1.7em;
+  font-weight: 400;
+  font-size: .9375rem;
+  display: inline-block;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button:not(:last-of-type) {
+  margin-bottom: 21px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button svg {
+  position: relative;
+  top: 1.1px;
+  left: auto;
+  right: -3px;
+}
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button:hover svg, 
+.Injections-section .Injections-main-wrapper .Injections-right .Injection-right-button:hover svg * {
+  color: inherit;
+}
+footer{
+    background-color: #1c1b42;
+    padding: 20px 20px 100px;
+}
+footer .foot-logo .common-img-parent {
+  height: 55px;
+}
+footer .foot-logo .common-img-parent img{
+    height: 100%;
+  width: 100%;
+}
+footer .container{
+    max-width: 1268px;
+}
+footer .footer-menu-wrap ul a {
+  color: #fff;
+  font-size: 1.125rem;
+  line-height: 1.7em;
+  opacity: .7;
+}
+footer .footer-menu-wrap ul.footer-menu {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  grid-row-gap: 10px;
+  margin-top: 11px;
+}
+footer .footer-top-wrap {
+  display: flex;
+}
+footer {
+  margin-top: 61px;
+}
+footer .footer-top-wrap .footer-menu-wrap {
+  margin-left: 55px;
+}
+footer .footer-menu-wrap ul.footer-menu li:not(:last-of-type) {
+  margin-right: 65px;
+}
+footer .footer-menu-wrap ul.footer-menu li {
+  width: 20%;
+  white-space: nowrap;
+  min-width: fit-content;
+}
+footer .footer-copyright p {
+  color: #fff;
+  text-align: center;
+  font-size: 1.125rem;
+  line-height: 1.7em;
+  margin-top: 85px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container {
+  opacity: 0;
+  transition: .3s ease-in-out;
+  background-color: #4a4a4a;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  position: absolute;
+  z-index: 1;
+  left: -10px;
+  right: auto;
+  transform: translateY(10px) scale(0.95);
+  transition:
+    opacity .25s ease-out,
+    transform .25s cubic-bezier(.2,.8,.2,1);
+    top: 63px;
+  bottom: auto;
+  pointer-events: none;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-rating-wrap:hover .plans-list-hover-container {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: all;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container div, 
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container div * {
+  color: #fff;
+  font-weight: 400;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .plan-list-hover-text-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.plans-list-rating-hover-wrap .plans-list-hover-container .plan-list-hover-text-wrap small {
+  display: block;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .plan-list-hover-text-wrap:not(:last-of-type) {
+  border-bottom: 1px solid #fff;
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+}
+.plans-section .plans-list-content-wrap .plans-list-rating-hover-wrap {
+  position: relative;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .score {
+	position: relative;
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 600;
+	font-size: 22px;
+	color: #fff;
+	margin-right: 20px;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .score.green {
+  border: 3px solid #00b67a;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap .plans-list-hover-container .score.blue {
+  border: 3px solid #1e90ff;
+}
+.plans-list-content-wrap .plans-list-rating-hover-wrap  .plans-list-hover-container::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 62px;
+  border-width: 0 10px 10px 10px;
+  border-style: solid;
+  border-color: transparent transparent #4a4a4a transparent;
+}
